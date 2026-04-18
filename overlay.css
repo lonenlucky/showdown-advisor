@@ -1,0 +1,45 @@
+#showdown-advisor-overlay {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 2147483647;
+  width: 230px;
+  color: #f8fafc;
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(4px);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  pointer-events: none;
+}
+
+#showdown-advisor-overlay header {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 8px 10px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+  color: #93c5fd;
+}
+
+#showdown-advisor-overlay .advisor-body {
+  padding: 10px;
+}
+
+#showdown-advisor-overlay p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+#showdown-advisor-overlay .advisor-recommendation {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+#showdown-advisor-overlay .advisor-reason {
+  font-size: 12px;
+  color: #cbd5e1;
+}
